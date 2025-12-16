@@ -1,0 +1,113 @@
+# Corporate Board Network Analysis  
+Business Analytics & Governance Project
+
+## Overview
+This project analyses corporate board networks within the financial sector to
+understand governance structures, interlocking directorates, and board composition.
+The analysis applies social network analysis concepts to real-world corporate data,
+with a focus on data collection, validation, and analytical interpretation.
+
+The project highlights how director networks are formed across companies and
+examines challenges related to data quality and transparency in governance analysis.
+
+---
+
+## Business Objective
+To examine how corporate boards are interconnected through shared directors and to:
+- Identify interlocking directorates across companies
+- Analyse board composition and diversity patterns
+- Understand governance implications of director networks
+- Evaluate real-world data challenges in corporate network analysis
+
+---
+
+## Data Sources
+- Company websites
+- Public regulatory records (Companies House)
+- Professional profiles (LinkedIn)
+
+Data was manually collected and cross-validated due to inconsistencies across sources,
+particularly in director naming and disclosure practices.
+
+---
+
+## Methodology
+
+### 1. Network Design
+- Modelled a **two-mode network** connecting directors and companies
+- Identified interlocking directorates where directors serve on multiple boards
+
+### 2. Data Validation
+- Reconciled inconsistencies in director names across platforms
+- Identified missing or delayed disclosures in public records
+- Evaluated limitations in director education and demographic data availability
+
+### 3. Analytical Focus
+- Board structure and connectivity
+- Diversity considerations (age, gender, background)
+- Governance implications of tightly networked boards
+
+---
+
+## Key Insights
+- Corporate boards in the financial sector show limited diversity in age and gender
+- Directors frequently sit on multiple boards, forming interconnected governance networks
+- Investment trusts operate differently from traditional firms, often relying on external
+  fund managers rather than internal employees
+- Data transparency and standardisation remain major challenges in governance analytics
+
+---
+
+## Challenges Identified
+- Inconsistent director naming across data sources
+- Delayed updates in public regulatory databases
+- Limited disclosure of director education and background
+- Gaps in demographic data affecting diversity analysis
+
+---
+
+## Business & Consulting Relevance
+This project demonstrates:
+- Applied analytical thinking in governance and network analysis
+- Real-world data collection and validation skills
+- Ability to translate qualitative network concepts into business insights
+- Understanding of corporate governance structures relevant to consulting and analytics roles
+
+---
+
+## Repository Structure
+corporate-board-network-analysis/
+│
+├── data/
+│ └── director_company_data.csv
+│
+├── documentation/
+│ └── network_analysis_notes.md
+│
+├── summary.md
+└── README.md
+
+---
+
+## Key Skills Demonstrated
+- Network Analysis (conceptual)
+- Data Collection & Validation
+- Corporate Governance Analysis
+- Analytical Reasoning
+- Research & Insight Generation
+- Professional Reporting
+
+---
+
+## Author
+Business Analytics & Consultancy Graduate  
+Interested in Business Analytics, Consulting, and Governance-focused roles
+
+🔗 LinkedIn: www.linkedin.com/in/dhruvansh-sharma-45690b233
+
+---
+
+## Disclaimer
+This project is based on publicly available information and academic analysis.
+Findings are intended for educational and portfolio purposes and may not represent
+complete corporate governance structures.
